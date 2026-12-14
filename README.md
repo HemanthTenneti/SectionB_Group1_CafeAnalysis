@@ -1,4 +1,6 @@
-# Café Sales Performance Dataset
+# Café Sales Performance Analysis
+
+Group project (Section B, Group 1): cleaning a year of transactions from a synthetic quick-service café, then analysing them in Google Sheets with pivot tables, KPIs and a dashboard.
 
 ## Project Overview
 This dataset contains detailed transactional sales records for a café operating under a quick-service model from **January 2023 through December 2023**. It supports sales performance analysis, KPI development, and operational decision-making.
@@ -29,8 +31,21 @@ This dataset contains detailed transactional sales records for a café operating
 - **Top Revenue Drivers:** Salad, Sandwich, Smoothie  
 - **Balanced Channels:** In-store and Takeaway revenue nearly equal  
 
-## Dashboard Overview 
+## Dashboard Overview
 ![Dashboard Mockup](./Dashboard/Dashboard.jpeg)
+
+The exported `.xlsx` dashboard lost some formatting, so [Dashboard/PLEASE_READ.md](Dashboard/PLEASE_READ.md) links to the original Google Sheet.
+
+## Repository Contents
+
+| Folder | What's in it |
+| --- | --- |
+| `Raw Data/` | The original transactions (`primary.csv`) and two backup extracts |
+| `Cleaned Data/` | The cleaned workbook and [Cleaning.md](Cleaned%20Data/Cleaning.md), a step-by-step cleaning log |
+| `Calculations & Pivot Tables/` | KPI calculations and pivot tables |
+| `Dashboard/` | The dashboard workbook and a screenshot |
+| `Documentation/` | The written report (PDF) |
+| `Presentation/` | The presentation slides |
 
 ## Analysis Suggestions
 1. **Revenue Trends:** Identify monthly demand stability.
